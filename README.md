@@ -1,0 +1,2 @@
+# assaigment-for-javascript
+javascript
